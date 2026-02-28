@@ -1,0 +1,29 @@
+{
+    "name": "al-quran-mosaf",
+    "version": "1.0.0",
+    "description": "AI-powered Islamic application named Al Quran Mosaf. Features include a Mushaf-style interface, Surah search, and AI-powered interactive reading modes.",
+    "main": "js/app.js",
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "preview": "vite preview",
+        "start": "npm run dev",
+        "format": "prettier --write \"**/*.{html,css,js}\"",
+        "lint": "eslint \"js/**/*.js\""
+    },
+    "keywords": [
+        "quran",
+        "mushaf",
+        "islam",
+        "islamic-app",
+        "ai"
+    ],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "eslint": "^8.56.0",
+        "prettier": "^3.2.5",
+        "vite": "^5.1.4"
+    },
+    "dependencies": {}
+}

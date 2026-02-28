@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Quran Mosaf</title>
+    <!-- Google Fonts for Premium Look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Main Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Main Navigation Header -->
+    <header class="app-header">
+        <div class="header-left">
+            <button id="menu-btn" class="icon-btn" aria-label="Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+        <div class="header-center">
+            <h1 class="app-title">Al Quran Mosaf</h1>
+        </div>
+        <div class="header-right">
+            <button id="about-btn" class="icon-btn" aria-label="About" title="About">
+                <i class="fa-solid fa-circle-info"></i>
+            </button>
+            <button id="settings-btn" class="icon-btn" aria-label="Settings" title="Settings">
+                <i class="fa-solid fa-gear"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Sidebar / Three-Dot Menu -->
+    <div id="sidebar" class="sidebar">
+        <div class="sidebar-header">
+            <h2>Surahs Index</h2>
+            <button id="close-menu-btn" class="icon-btn"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="search-container">
+            <i class="fa-solid fa-magnifying-glass search-icon"></i>
+            <input type="text" id="surah-search" placeholder="Search by name or number...">
+        </div>
+        <div id="surah-list" class="surah-list">
+            <!-- Surah items will be injected here via JS -->
+        </div>
+    </div>
+    <div id="sidebar-overlay" class="overlay"></div>
+
+    <!-- Main Content Area -->
+    <main class="app-content">
+        <!-- Mushaf Layout View -->
+        <div class="mushaf-container">
+            <div class="mushaf-page border-floral">
+                <!-- Top controls for reading mode -->
+                <div class="reading-controls">
+                    <div class="mode-selector">
+                        <button class="mode-btn active" data-mode="arabic">Arabic</button>
+                        <button class="mode-btn" data-mode="translation">Urdu Translation</button>
+                        <button class="mode-btn" data-mode="ai">AI Support</button>
+                    </div>
+                </div>
+
+                <!-- Content Area -->
+                <div id="quran-content" class="quran-content mode-arabic">
+                    <!-- Bismillah -->
+                    <div class="bismillah">بِسْمِ ٱللَّهِ ٱلرَّحْمَـٰنِ ٱلرَّحِيمِ</div>
+                    
+                    <!-- Verses will be injected here -->
+                    <div class="verse-container" id="verses-display">
+                        <p class="verse-text arabic-text">الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ ﴿٢﴾</p>
+                        <p class="verse-text arabic-text">الرَّحْمَـٰنِ الرَّحِيمِ ﴿٣﴾</p>
+                        <p class="verse-text arabic-text">مَالِكِ يَوْمِ الدِّينِ ﴿٤﴾</p>
+                        <p class="verse-text arabic-text">إِيَّاكَ نَعْبُدُ وَإِيَّاكَ نَسْتَعِينُ ﴿٥﴾</p>
+                        <p class="verse-text arabic-text">اهْدِنَا الصِّرَاطَ الْمُسْتَقِيمَ ﴿٦﴾</p>
+                        <p class="verse-text arabic-text">صِرَاطَ الَّذِينَ أَنْعَمْتَ عَلَيْهِمْ غَيْرِ الْمَغْضُوبِ عَلَيْهِمْ وَلَا الضَّالِّينَ ﴿٧﴾</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modals -->
+
+    <!-- About Modal -->
+    <div id="about-modal" class="modal">
+        <div class="modal-content premium-border">
+            <span class="close-btn" data-target="about-modal">&times;</span>
+            <div class="about-section english">
+                <h2>Developer Information</h2>
+                <ul>
+                    <li><strong>Developer Name:</strong> MOHAMMAD SHOAIB AHMAD TAMIM</li>
+                    <li><strong>Developer Nationality:</strong> BANGLADESH</li>
+                    <li><strong>Technologies Used:</strong> PYTHON & COMPUTER</li>
+                    <li><strong>App Version:</strong> 2.3.2026V</li>
+                </ul>
+            </div>
+            <hr class="golden-hr">
+            <div class="about-section bengali">
+                <h2>ডেভেলপার পরিচিতি</h2>
+                <ul>
+                    <li><strong>নাম:</strong> মোহাম্মদ শোয়েব আহমেদ তামিম</li>
+                    <li><strong>জাতীয়তা:</strong> বাংলাদেশ</li>
+                    <li><strong>ব্যবহৃত প্রযুক্তি:</strong> পাইথন এবং কম্পিউটার</li>
+                    <li><strong>অ্যাপ সংস্করণ:</strong> 2.3.2026V</li>
+                </ul>
+                <div class="bengali-extra">
+                    <h3>অ্যাপের উদ্দেশ্য</h3>
+                    <p>এই অ্যাপটির উদ্দেশ্য হল ব্যবহারকারীদের জন্য একটি প্রিমিয়াম এবং এআই-সমর্থিত কুরআন পড়ার অভিজ্ঞতা প্রদান করা।</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Settings & Auth Modal -->
+    <div id="settings-modal" class="modal">
+        <div class="modal-content premium-border">
+            <span class="close-btn" data-target="settings-modal">&times;</span>
+            <div id="auth-container">
+                <div class="auth-tabs">
+                    <button class="auth-tab active" data-target="login-form">Login</button>
+                    <button class="auth-tab" data-target="register-form">Register</button>
+                </div>
+
+                <!-- Login Form -->
+                <form id="login-form" class="auth-form active">
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" id="login-email" required placeholder="Enter your email">
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="login-password" required placeholder="Enter your password">
+                    </div>
+                    <button type="submit" class="gold-btn">Login</button>
+                </form>
+
+                <!-- Registration Form -->
+                <form id="register-form" class="auth-form" style="display: none;">
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>First Name</label>
+                            <input type="text" id="reg-fname" required>
+                        </div>
+                        <div class="input-group">
+                            <label>Last Name</label>
+                            <input type="text" id="reg-lname" required>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" id="reg-email" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Password</label>
+                        <input type="password" id="reg-password" required>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-group">
+                            <label>Country</label>
+                            <select id="reg-country" required>
+                                <option value="">Select Country</option>
+                                <option value="Bangladesh">Bangladesh</option>
+                                <option value="Saudi Arabia">Saudi Arabia</option>
+                                <option value="India">India</option>
+                                <option value="Pakistan">Pakistan</option>
+                                <option value="USA">USA</option>
+                                <option value="UK">UK</option>
+                            </select>
+                        </div>
+                        <div class="input-group">
+                            <label>District</label>
+                            <select id="reg-district" required>
+                                <option value="">Select District</option>
+                                <option value="Dhaka">Dhaka</option>
+                                <option value="Chittagong">Chittagong</option>
+                                <option value="Sylhet">Sylhet</option>
+                                <option value="Rajshahi">Rajshahi</option>
+                            </select>
+                        </div>
+                    </div>
+                    <button type="submit" class="gold-btn">Register</button>
+                </form>
+
+                <!-- User Info Display (Shown after login) -->
+                <div id="user-info-display" style="display: none;">
+                    <h2>User Information</h2>
+                    <div class="user-card">
+                        <div class="info-row"><i class="fa-solid fa-user"></i> <span id="disp-name">Shoaib Ahmad</span></div>
+                        <div class="info-row"><i class="fa-solid fa-calendar-days"></i> <span id="disp-date">Registered: 28 Feb 2026</span></div>
+                        <div class="info-row"><i class="fa-solid fa-globe"></i> <span id="disp-country">Bangladesh</span></div>
+                        <div class="info-row"><i class="fa-solid fa-location-dot"></i> <span id="disp-district">Dhaka</span></div>
+                    </div>
+                    <button id="logout-btn" class="gold-btn outline">Logout</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Interaction Popover (Hidden by default) -->
+    <div id="ai-popover" class="modal ai-modal">
+        <div class="modal-content ai-content">
+            <span class="close-btn" data-target="ai-popover">&times;</span>
+            <div class="verse-preview">
+                <p id="ai-verse-arabic" class="arabic-text"></p>
+            </div>
+            <div class="ai-actions">
+                <h3>AI Support Options</h3>
+                <div class="action-buttons">
+                    <button class="ai-btn" id="btn-translate-lang"><i class="fa-solid fa-language"></i> Select Language</button>
+                    <button class="ai-btn" id="btn-explain"><i class="fa-solid fa-book-open"></i> Request Meaning</button>
+                    <button class="ai-btn" id="btn-ask-ai"><i class="fa-solid fa-robot"></i> Ask AI Chat</button>
+                </div>
+            </div>
+            <div id="ai-chat-area" class="ai-chat-area" style="display: none;">
+                <div class="chat-history" id="chat-history"></div>
+                <div class="chat-input-wrapper">
+                    <input type="text" id="ai-chat-input" placeholder="Ask question about this verse...">
+                    <button id="send-ai-chat"><i class="fa-solid fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
